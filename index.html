@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIVE IN. 潛水趣 - 找到你的下一片海</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <section id="NavContent">
+            <h1 id="Logo"><a href="index.htm">DIVE IN. 潛水趣</a></h1>
+            <nav>
+                <ul id="MenuContent">
+                    <li><a href="#Knowledge">潛水知識</a></li>
+                    <li><a href="#DiveSites">熱門潛點</a></li>
+                    <li><a href="#Groups">最新揪團</a></li>
+                    <li><a href="#Contacts">加入我們</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- 廣告輪播區 -->
+        <div id="Carousel">
+            <ul>
+                <li id="One" class="CarouselImg Active"><p>探索綠島「鋼鐵礁」的壯闊</p></li>
+                <li id="Two" class="CarouselImg"><p>與小琉球海龜共舞</p></li>
+                <li id="Three" class="CarouselImg"><p>墾丁後壁湖：初學者的天堂</p></li>
+            </ul>
+            <div class="Controls">
+                <button id="PrevBtn">Prev</button>
+                <button id="NextBtn">Next</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="IndexMain">
+        <!-- 潛水知識 -->
+        <section id="Knowledge" class="BackColor">
+            <div class="Title">
+                <h2>DIVE KNOWLEDGE</h2>
+                <p class="LineAll LineWhite"></p>
+            </div>
+            <ul>
+                <li>從體驗潛水到 PADI 考照，我們提供最完整的教育資訊。</li>
+            </ul>
+        </section>
+
+        <!-- 熱門潛點 -->
+        <section id="DiveSites">
+            <div class="Title">
+                <h2 class="H2Color">HOT SITES</h2>
+                <p class="LineAll LineBlue"></p>
+            </div>
+            <ul id="Cards">
+                <li class="Cards">
+                    <div class="CardPadding">
+                        <h3>綠島 - 鋼鐵礁</h3>
+                        <ul>
+                            <li>適合對象：AOW</li>
+                            <li>亮點：燕魚群</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="Cards">
+                    <div class="CardPadding">
+                        <h3>小琉球 - 衫福</h3>
+                        <ul>
+                            <li>適合對象：OW</li>
+                            <li>亮點：海龜保證班</li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 揪團表單 -->
+        <section id="Contacts" class="BackColor">
+            <div class="Title">
+                <h2>FIND BUDDY</h2>
+                <p class="LineAll LineWhite"></p>
+            </div>
+            <form id="Contact">
+                <input type="text" placeholder="您的姓名" required>
+                <input type="email" placeholder="電子信箱" required>
+                <div>
+                    <label><input type="radio" name="Q" checked> 尋找潛伴</label>
+                    <label><input type="radio" name="Q"> 裝備諮詢</label>
+                </div>
+                <textarea placeholder="想說的話..." rows="5"></textarea>
+                <p>
+                    <button type="submit" class="BtnMain">確認送出</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="Year"></span> DIVE IN. All Rights Reserved.</p>
+    </footer>
+
+<script src="css/javascript/script.js"></script>
+</body>
+</html>

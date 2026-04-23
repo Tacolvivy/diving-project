@@ -1,0 +1,44 @@
+/* 基本重置 */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft JhengHei", sans-serif; }
+body { line-height: 1.6; color: #333; overflow-x: hidden; }
+
+/* 配色與排版 */
+#NavContent { background: #fff; display: flex; justify-content: space-between; padding: 20px 5%; align-items: center; }
+#MenuContent { display: flex; list-style: none; }
+#MenuContent li { margin-left: 20px; }
+#MenuContent a { text-decoration: none; color: #003366; font-weight: bold; }
+
+/* 輪播圖核心 */
+#Carousel { height: 500px; position: relative; background: #001a33; overflow: hidden; }
+.CarouselImg { 
+    height: 100%; width: 100%; 
+    display: none; /* 預設隱藏 */
+    justify-content: center; align-items: center;
+    background-size: cover; background-position: center;
+    transition: opacity 1s ease;
+}
+.CarouselImg.Active { display: flex; opacity: 1; }
+.CarouselImg p { color: #fff; font-size: 2rem; background: rgba(0,0,0,0.4); padding: 10px 30px; border-radius: 30px; }
+
+/* 暫時用顏色代替圖片 (你可以換成 background-image) */
+#One { background-color: #003366; }
+#Two { background-color: #00509d; }
+#Three { background-color: #0077be; }
+
+.Controls { position: absolute; bottom: 20px; width: 100%; text-align: center; }
+.Controls button { padding: 10px 20px; cursor: pointer; background: white; border: none; border-radius: 5px; margin: 0 5px; }
+
+/* 區塊樣式 */
+section { padding: 80px 10%; text-align: center; }
+.BackColor { background: #003366; color: white; }
+.LineAll { width: 50px; height: 3px; margin: 20px auto; }
+.LineWhite { background: white; }
+.LineBlue { background: #0077be; }
+
+/* 卡片設計 */
+#Cards { display: flex; justify-content: center; gap: 20px; list-style: none; margin-top: 30px; }
+.Cards { background: #f9f9f9; border-radius: 10px; width: 300px; padding: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+/* 表單 */
+#Contact input, #Contact textarea { width: 100%; margin-bottom: 15px; padding: 10px; border-radius: 5px; border: none; }
+.BtnMain { background: #ff7f50; color: white; border: none; padding: 10px 30px; font-size: 1.1rem; border-radius: 5px; cursor: pointer; }
